@@ -65,4 +65,4 @@ Run the included PowerShell build script:
 This script will automatically set up a virtual environment, install dependencies, and run PyInstaller. The final executable will be located in `dist/CodeSigner/CodeSigner.exe`.
 
 ## License
-Copyright © Interswitch EA. All Rights Reserved.
+Copyright © Joseph Lusoma. All Rights Reserved.
